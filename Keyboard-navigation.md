@@ -1,5 +1,3 @@
-# Keyboard navigation
-
 The keyboard navigation has been implemented. The support is experimental yet.
 
 To enable it, you need to check the correct checkbox in the settings:
