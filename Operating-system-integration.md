@@ -1,3 +1,5 @@
-You can enable some system integration through the settings. The operating system integration works only in Windows now. You can use the right click menu to interact with both .pbo files and the folders as well to double click on .pbo files to open them in PBO Viewer.
+You can enable some system integration through the settings.
+* The first option is global to all the operating system.
+* The second option is **Windows only**, it will provide you the ability to open your files by double clicking it or with a right click.
 
 ![alt text](https://i.ibb.co/t3MmsmC/Pbo-Viewer-Mc-Nb-MRXhbx.png)
