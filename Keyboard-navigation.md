@@ -16,5 +16,5 @@ When you open a folder or a PBO, you will see the first item with a blue backgro
 - File item: you will start it
 
 ### Mouse button key
-- Button 4: you will navigate to the previous folder
-- Button 5: you will navigate to the next folder you've navigated before
+- `Button 4`: you will navigate to the previous folder
+- `Button 5`: you will navigate to the next folder you've navigated before
